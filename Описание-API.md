@@ -47,7 +47,22 @@
 <tbody>
 <tr>
 <td>`POST /api/authenticate`</td>
-<td></td>
+<td>Войти в систему</td>
+<td>
+```js
+{
+    "username": /* логин */
+    "password": /* пароль */
+}
+```
+</td>
+<td>
+```js
+{
+    "token": /* токен */
+}
+```
+</td>
 </tr>
 </tbody>
 </table>
