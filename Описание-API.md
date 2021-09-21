@@ -11,7 +11,7 @@
 ## Общее описание API
 
 Запросы либо GET, либо POST. В теле POST запроса - json.
-OAuth токен в хедере Authorization.
+Токен в хедере Authorization.
 
 Успешные ответы имеют вид:
 
