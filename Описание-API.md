@@ -45,6 +45,8 @@
 </tr>
 </thead>
 <tbody>
+
+
 <tr>
 <td><pre>POST /api/authenticate</pre></td>
 <td>Войти в систему</td>
@@ -64,5 +66,18 @@
 </pre>
 </td>
 </tr>
+
+<tr>
+<td><pre>GET /api/me</pre></td>
+<td>Получить информацию о текущем пользователе</td>
+<td>&mdash;</td>
+<td>
+<pre>
+/* UserObject */
+</pre>
+</td>
+</tr>
+
+
 </tbody>
 </table>
