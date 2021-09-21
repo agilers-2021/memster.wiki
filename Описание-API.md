@@ -46,22 +46,22 @@
 </thead>
 <tbody>
 <tr>
-<td>`POST /api/authenticate`</td>
+<td><pre>POST /api/authenticate</pre></td>
 <td>Войти в систему</td>
 <td>
-```js
+<pre>
 {
     "username": /* логин */
     "password": /* пароль */
 }
-```
+</pre>
 </td>
 <td>
-```js
+<pre>
 {
     "token": /* токен */
 }
-```
+</pre>
 </td>
 </tr>
 </tbody>
