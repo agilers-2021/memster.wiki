@@ -88,7 +88,7 @@
 {
     "display_name": "<имя на сервисе>",
     "password": "<пароль>",
-    "set_photo": "<id, возвращённый /api/upload>",
+    "set_photo": "<base64-encoded картинка>",
     "delete_photo": true,
 }
 </pre>
