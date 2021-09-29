@@ -2,10 +2,10 @@
 
 ```js
 {
-    "id": "<id>",
-    "username": "<логин>",
-    "display_name": "<имя на сервисе>",
-    "current_photo_url": "<current_photo_url>" или null
+    "id": /* id */,
+    "username": /* логин */,
+    "display_name": /* имя на сервисе */,
+    "current_photo_url": /* урл фотки или null */
 }
 ```
 
@@ -107,9 +107,9 @@
 <pre>
 // Все поля опциональны
 {
-    "display_name": "<имя на сервисе>",
-    "password": "<пароль>",
-    "set_photo": "<base64-encoded картинка>",
+    "display_name": /* имя на сервисе */,
+    "password": /* пароль */,
+    "set_photo": /* base64-encoded картинка */,
     "delete_photo": true,
 }
 </pre>
@@ -125,7 +125,7 @@
 <pre>
 {
     "user": /* UserObject */,
-    "sign": "<какой-то токен, который потом надо передать в /api/vote>"
+    "sign": /* какой-то токен, который потом надо передать в /api/vote */
 }
 </pre>
 </td>
@@ -137,8 +137,8 @@
 <td>
 <pre>
 {
-    "user_id": id юзера,
-    "sign": "<ну тот самый токен>",
+    "user_id": /* id юзера */,
+    "sign": /* ну тот самый токен> */,
     "action": "match" или "ignore"
 }
 </pre>
