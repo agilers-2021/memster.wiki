@@ -79,6 +79,21 @@
 </td>
 </tr>
 
-
+<tr>
+<td><pre>POST /api/settings</pre></td>
+<td>Обновить информацию о пользователе</td>
+<td>
+<pre>
+// Все поля опциональны
+{
+    "display_name": "<имя на сервисе>",
+    "password": "<пароль>",
+    "set_photo": "<id, возвращённый /api/upload>",
+    "delete_photo": true,
+}
+</pre>
+</td>
+<td>&mdash;</td>
+</tr>
 </tbody>
 </table>
