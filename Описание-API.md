@@ -3,8 +3,8 @@
 ```js
 {
     "id": "<id>",
-    "display_name": "<display_name>",
-    "current_photo_url": "<current_photo_url>" or null
+    "display_name": "<имя на сервисе>",
+    "current_photo_url": "<current_photo_url>" или null
 }
 ```
 
@@ -95,5 +95,39 @@
 </td>
 <td>&mdash;</td>
 </tr>
+
+<tr>
+<td><pre>GET /api/match</pre></td>
+<td>Получить следующего кандидата</td>
+<td>&mdash;</td>
+<td>
+<pre>
+{
+    "user": /* UserObject */,
+    "sign": "<какой-то токен, который потом надо передать в /api/vote>"
+}
+</pre>
+</td>
+</tr>
+
+<tr>
+<td><pre>POST /api/swipe</pre></td>
+<td>Проголосовать за рекомендацию (свайпнуть)</td>
+<td>
+<pre>
+{
+    "user_id": id юзера,
+    "sign": "<ну тот самый токен>",
+    "action": "match" или "ignore"
+}
+</pre>
+</td>
+<td>
+<pre>
+/* UserObject */
+</pre>
+</td>
+</tr>
+
 </tbody>
 </table>
