@@ -3,6 +3,7 @@
 ```js
 {
     "id": "<id>",
+    "username": "<логин>",
     "display_name": "<имя на сервисе>",
     "current_photo_url": "<current_photo_url>" или null
 }
@@ -51,6 +52,26 @@
 <tr>
 <td><pre>POST /api/authenticate</pre></td>
 <td>Войти в систему</td>
+<td>
+<pre>
+{
+    "username": /* логин */
+    "password": /* пароль */
+}
+</pre>
+</td>
+<td>
+<pre>
+{
+    "token": /* токен */
+}
+</pre>
+</td>
+</tr>
+
+<tr>
+<td><pre>POST /api/register</pre></td>
+<td>Зарегистрироваться</td>
 <td>
 <pre>
 {
