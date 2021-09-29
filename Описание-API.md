@@ -124,7 +124,7 @@
 </td>
 <td>
 <pre>
-/* UserObject */
+&mdash;
 </pre>
 </td>
 </tr>
