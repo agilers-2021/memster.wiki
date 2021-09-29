@@ -77,6 +77,7 @@
 {
     "username": /* логин */
     "password": /* пароль */
+    "display_name": /* имя на сервисе */
 }
 </pre>
 </td>
