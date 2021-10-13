@@ -133,7 +133,7 @@
 </tr>
 
 <tr>
-<td><pre>POST /api/swipe</pre></td>
+<td><pre>POST /api/vote</pre></td>
 <td>Проголосовать за рекомендацию (свайпнуть)</td>
 <td>
 <pre>
