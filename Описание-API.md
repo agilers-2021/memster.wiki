@@ -194,5 +194,21 @@ get-параметр id, id пользователя, чат с которым �
 </td>
 </tr>
 
+<tr>
+<td><pre>POST /api/send_message</pre></td>
+<td>Отправить сообщение пользователю</td>
+<td>
+<pre>
+{
+    "receiver": /* id получателя */,
+    "text": /* сообщение */
+}
+</pre>
+</td>
+<td>
+<pre>&mdash;</pre>
+</td>
+</tr>
+
 </tbody>
 </table>
