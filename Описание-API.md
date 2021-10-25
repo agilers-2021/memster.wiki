@@ -9,6 +9,18 @@
 }
 ```
 
+## Тип ChatMessage
+
+```js
+{
+    "id": /* id */,
+    "text": /* текст сообщения */,
+    "datetime": /* timestamp отправки сообщения */,
+    "sender": /* id отправителя */,
+    "receiver": /* id получателя */
+}
+```
+
 ## Общее описание API
 
 Запросы либо GET, либо POST. В теле POST запроса - json.
@@ -147,6 +159,37 @@
 <td>
 <pre>
 &mdash;
+</pre>
+</td>
+</tr>
+
+
+<tr>
+<td><pre>GET /api/chats</pre></td>
+<td>Получить список пользователей, с которыми есть чат</td>
+<td>
+<pre>
+&mdash;
+</pre>
+</td>
+<td>
+<pre>
+[ /* UserObject */ ]
+</pre>
+</td>
+</tr>
+
+<tr>
+<td><pre>GET /api/get_chat</pre></td>
+<td>Получить сообщения чата</td>
+<td>
+get-параметр id, id пользователя, чат с которым нужно получить.
+</td>
+<td>
+<pre>
+{
+    "messages": [ /* ChatMessage */ ]
+}
 </pre>
 </td>
 </tr>
