@@ -5,7 +5,7 @@
     "id": /* id */,
     "username": /* логин */,
     "display_name": /* имя на сервисе */,
-    "current_photo_url": /* урл фотки или null */
+    "photo_urls": /* лист с урлами фоток */
 }
 ```
 
@@ -123,7 +123,7 @@
     "display_name": /* имя на сервисе */,
     "password": /* пароль */,
     "set_photo": /* base64-encoded картинка */,
-    "delete_photo": true,
+    "delete_photo": /* ссфлка на фотку которуя надо удалить */,
 }
 </pre>
 </td>
