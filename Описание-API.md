@@ -150,7 +150,6 @@
 <td>
 <pre>
 {
-    "user_id": /* id юзера */,
     "sign": /* ну тот самый токен> */,
     "action": "match" или "ignore"
 }
